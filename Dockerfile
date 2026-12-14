@@ -13,7 +13,7 @@ COPY . .
 RUN CGO_ENABLED=0 GOOS=${TARGETOS} GOARCH=${TARGETARCH} \
     go build -ldflags="-s -w" -o /go-git-commit-action ./cmd/main.go
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache \
     git \
